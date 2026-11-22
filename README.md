@@ -70,9 +70,11 @@ it with no other compiler.
 - `checker/build-linux.sh STAGE0_PE32_DIR OUTPUT` builds it as a static 32-bit
   Linux binary with a stage0-pe32 checkout's M2-Planet and mescc-tools, built
   first as ci.yml's `linux` job does.
-- `checker/build-windows.cmd` builds it with the tools a
-  [stage0-pe32](https://github.com/Novavero-AI/stage0-pe32) checkout built from
-  its seed.
+- `checker\build-windows.cmd STAGE0_PE32_DIR OUTPUT_DIR` builds it as
+  `OUTPUT_DIR\mmcheck.exe` with the tools `x86\mescc-tools-mini.cmd` builds
+  from the seed in a
+  [stage0-pe32](https://github.com/Novavero-AI/stage0-pe32) checkout at
+  `STAGE0_PE32_REF`, submodules included, as ci.yml's `windows` job does.
 
 ## License
 

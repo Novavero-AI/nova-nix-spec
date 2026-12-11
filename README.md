@@ -68,8 +68,9 @@ it with no other compiler.
   `mmcheck.c` in turn, except capacity limits, invariants no input reaches and
   the checks on opening and reading a file, and requires a test to notice.
 - `checker/build-linux.sh STAGE0_PE32_DIR OUTPUT` builds it as a static 32-bit
-  Linux binary with a stage0-pe32 checkout's M2-Planet and mescc-tools, built
-  first as ci.yml's `linux` job does.
+  Linux binary with the M2-Planet and mescc-tools of a stage0-pe32 checkout at
+  `STAGE0_PE32_REF`, submodules included, built first as ci.yml's `linux` job
+  does.
 - `checker\build-windows.cmd STAGE0_PE32_DIR OUTPUT_DIR` builds it as
   `OUTPUT_DIR\mmcheck.exe` with the tools `x86\mescc-tools-mini.cmd` builds
   from the seed in a

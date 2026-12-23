@@ -1,7 +1,11 @@
 /-! Real statements about the Nix store layer, with no hash axiom. -/
 namespace NixLayer
 
-/-! ### ATerm strings, mirroring `escapeATermBytes` and `pStringContent` -/
+/-! ### ATerm strings
+
+`escape` mirrors `escapeATermBytes`. `scan` accepts more than
+`pStringContent`, which refuses an unknown escape and a raw newline,
+carriage return or tab. -/
 
 def esc (c : UInt8) : List UInt8 :=
   if c = 92 then [92, 92] else if c = 34 then [92, 34]

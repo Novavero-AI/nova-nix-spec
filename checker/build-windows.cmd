@@ -23,6 +23,7 @@ if not exist "%OUT%" mkdir "%OUT%"
 	-f "%LIBC%\sys\types.h" ^
 	-f "%LIBC%\stddef.h" ^
 	-f "%LIBC%\sys\utsname.h" ^
+	-f "%LIBC%\x86\windows\utf8.c" ^
 	-f "%LIBC%\x86\windows\ntdll.c" ^
 	-f "%LIBC%\x86\windows\unistd.c" ^
 	-f "%LIBC%\x86\windows\process.c" ^
